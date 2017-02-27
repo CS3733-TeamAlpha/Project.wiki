@@ -20,3 +20,6 @@ Node type specifications:
 <div>
 6~19 - Special nodes that connect to each other automatically. These should only be created in pairs.
 </div>
+<div>
+20 - stairway
+</div>
