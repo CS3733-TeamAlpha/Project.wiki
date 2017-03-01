@@ -24,5 +24,5 @@ Node type specifications:
 20 - stairway
 </div>
 <div>
-21 - parking log
+21 - parking lot
 </div>
