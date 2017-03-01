@@ -23,3 +23,6 @@ Node type specifications:
 <div>
 20 - stairway
 </div>
+<div>
+21 - parking log
+</div>
